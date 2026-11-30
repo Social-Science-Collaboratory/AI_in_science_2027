@@ -11,6 +11,10 @@
 # stray R device output
 Rplots.pdf
 
+# Python environments and caches (vibe-graveyard)
+.venv/
+__pycache__/
+
 # knitr figure dirs left beside a chapter when quarto renders it on its own
 # (the book's own copies live under _book/)
 /index_files/
