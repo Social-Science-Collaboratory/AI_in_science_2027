@@ -48,8 +48,15 @@ book:
     - name: "Rui Jin"
       affiliations:
         - name: "Department of Psychology"
+    - name: "Hannah Johns"
+      orcid: "0009-0009-1333-3844"
+      affiliations:
+        - name: "Department of Computer & Information Science & Engineering"
     - name: "Zhongchi Li"
       orcid: "0009-0008-5036-2727"
+      affiliations:
+        - name: "Department of Psychology"
+    - name: "Luc NeJame"
       affiliations:
         - name: "Department of Psychology"
     - name: "Sooyeon Park"
