@@ -25,6 +25,7 @@ figure-packages/     self-contained packages that draw the chapters' figures
 theme/               SCSS and the HTML partials _quarto.yml pulls in
 media/               files served by the site itself (podcast audio, PDFs)
 cover.png            book cover art (not currently wired into the build)
+LICENSE              CC0 1.0 public-domain dedication
 ```
 
 Chapter files are numbered by their **seminar week**, so the numbering starts
@@ -50,6 +51,7 @@ nothing in here becomes a stray page.
 | `data-collection/` | Week 6, Figure 2: a grant proposal's "science with AI in five easy steps" workflow beside its title and abstract |
 | `outreach-agent/` | Week 11, Figure 2: an AI outreach agent's workflow (draw.io) beside a ChatGPT image of the AI overload it causes |
 | `error-audit/` | Week 12, Figure 2: an AI error audit of the instructor's former lab, from the public announcement to the email the instructor received |
+| `vibe-graveyard/` | Epilogue: topic model of Vibe Graveyard's AI-failure stories, an undergraduate prototype (Python; see its README) |
 
 A chapter uses one by sourcing its R from the **project root** — chunks run
 with `execute-dir: project`, so the path is the same one `index.qmd` uses:
@@ -72,4 +74,13 @@ quarto render      # full build into _book/ (HTML + PDF)
 
 The figure packages need R with `ggplot2`, `cowplot`, `dplyr`,
 `tidyr`, `forcats`, `readr`, `png`, `ragg` and `qrcode`; the PDF build needs a
-TeX install. `_book/` and `.quarto/` are build output and are not committed.
+TeX install. `vibe-graveyard/` is Python and is not run by the book build; its
+figure is committed as a PNG. `_book/` and `.quarto/` are build output and are not committed.
+
+## License
+
+The book's text, figures, data and code are dedicated to the public domain
+under [CC0 1.0](LICENSE), except for material the authors did not create,
+which keeps its original terms. That includes screenshots and figures reproduced
+from cited works, the citation style (`nature.csl`, CC BY-SA 3.0), and the
+IBM Plex fonts in `figure-packages/vibe-graveyard/fonts/` (SIL Open Font License).

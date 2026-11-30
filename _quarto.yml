@@ -15,20 +15,24 @@ book:
   title: "2027 UF Guide to AI in Science"
   author:
     - name: "Nicholas A. Coles"
+      orcid: "0000-0001-8583-5610"
       email: "ncoles@ufl.edu"
       affiliations:
         - name: "Department of Psychology"
         - name: "Bureau of Economic and Business Research"
     - name: "Abhay Alaukik"
+      orcid: "0000-0001-8540-4052"
       affiliations:
         - name: "Department of Psychology"
     - name: "Majed A. Arishi"
       affiliations:
         - name: "Department of Civil and Coastal Engineering"
     - name: "Shanting Chen"
+      orcid: "0000-0003-3390-2513"
       affiliations:
         - name: "Department of Psychology"
     - name: "Annabel V. Dang"
+      orcid: "0009-0009-2814-8211"
       affiliations:
         - name: "Department of Psychology"
     - name: "Jungjae Im"
@@ -38,12 +42,14 @@ book:
       affiliations:
         - name: "Department of Psychology"
     - name: "Minyi Jiang"
+      orcid: "0009-0002-5771-893X"
       affiliations:
         - name: "Department of Psychology"
     - name: "Rui Jin"
       affiliations:
         - name: "Department of Psychology"
     - name: "Zhongchi Li"
+      orcid: "0009-0008-5036-2727"
       affiliations:
         - name: "Department of Psychology"
     - name: "Sooyeon Park"
@@ -56,9 +62,11 @@ book:
       affiliations:
         - name: "Department of Marketing"
     - name: "Paola J. Sullivan"
+      orcid: "0009-0001-8642-0086"
       affiliations:
         - name: "Department of Family, Youth and Community Sciences"
     - name: "Lyra G. Toohey"
+      orcid: "0009-0005-9426-1942"
       affiliations:
         - name: "Department of Psychology"
     - name: "Sofia C. Villanueva"
