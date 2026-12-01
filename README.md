@@ -24,6 +24,7 @@ nature.csl           citation style
 figure-packages/     self-contained packages that draw the chapters' figures
 theme/               SCSS and the HTML partials _quarto.yml pulls in
 media/               files served by the site itself (podcast audio, PDFs)
+data/                vote totals behind the Epilogue's top-10 table
 cover.png            book cover art (not currently wired into the build)
 LICENSE              CC0 1.0 public-domain dedication
 ```
