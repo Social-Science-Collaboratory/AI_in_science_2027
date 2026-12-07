@@ -80,7 +80,7 @@ book:
     - name: "Sofia C. Villanueva"
       affiliations:
         - name: "Department of Psychology"
-  date: today
+  date: "2026-12-07"
   doi: "10.5281/zenodo.24691874"
   repo-url: https://github.com/Social-Science-Collaboratory/AI_in_science_2027
   repo-branch: main
