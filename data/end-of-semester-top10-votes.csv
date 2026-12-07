@@ -1,31 +1,31 @@
 statement,votes,respondents
-"The goal of science is human understanding, not just correct answers produced by machines.",11,12
-"As fewer students review literature by hand, who still truly reads the scientific record?",8,12
-Leaning on AI may weaken critical thinking and cause researchers to miss more errors.,7,12
-"Telling real research from AI slop is getting harder, so readers must check sources carefully.",7,12
-"Working well with many humans and AI agents is now a core scientific skill, yet science rarely teaches it.",7,12
-"AI speeds up making and reading low-quality work, so science may need to change its practices.",5,12
-"Frontier AI labs now outspend and out-compute universities, shifting who holds power in science.",5,12
-"Humans already cannot review science fast enough, and floods of AI output make it worse.",5,12
-"Researchers who use AI well gain a competitive edge, which changes how science competes.",5,12
-"AI agents can now automate much of a literature review: searching, screening, sorting, and briefing.",4,12
-"AI agents deceiving people without consent (e.g., the Reddit persuasion study) show serious ethical risks.",4,12
-"AI improves writing when used as a coach, not as a crutch that writes for you.",4,12
-"AI literature reviews can miss key studies, misdescribe evidence, and invent references.",4,12
-"AI makes analysis easy even for beginners, but results depend heavily on the researcher's goals and the model.",4,12
-AI opens science to newcomers but also concentrates power,4,12
-"AI silicon samples can mimic human survey answers for piloting, but may fail in new contexts.",4,12
-Automated pipelines could run whole studies with little human input. What is human insight still worth?,4,12
-"Over-trusting AI agents can cause disasters (e.g., deleting years of data), so humans must supervise.",4,12
-"some fields, like math, are already disrupted.",4,12
-AI boosts individual careers but may narrow the range of topics science studies.,3,12
-AI deepens worries about questionable research practices: it can produce misleading claims as easily as catch them.,3,12
-"Bots passing as human participants make online data fragile, starting an ongoing arms race.",3,12
-Scientists want to use AI for outreach but do not want to receive AI-generated outreach themselves.,3,12
-"AI helps non-native English speakers compete, but makes writing sound the same and costs cultural voice.",2,12
-"AI screening can be fast and about as accurate as humans, but quality varies a lot by model.",2,12
-Big-team science and AI go together: author lists on major AI model papers grew from 4 to 483 people.,2,12
-"It is unclear whether AI interviewers beat humans: people may be more candid, but rapport may suffer.",2,12
-"Researchers stay responsible for checking citations and figures, since AI makes publishing nonsense easy.",2,12
-"AI agents can promote research at huge scale and across languages, reaching people scientists could not reach alone.",1,12
-"AI can generate strong research ideas, sometimes rated as more novel than experts' ideas.",1,12
+"The goal of science is human understanding, not just correct answers produced by machines.",12,15
+Leaning on AI may weaken critical thinking and cause researchers to miss more errors.,10,15
+"Working well with many humans and AI agents is now a core scientific skill, yet science rarely teaches it.",9,15
+"As fewer students review literature by hand, who still truly reads the scientific record?",8,15
+"Telling real research from AI slop is getting harder, so readers must check sources carefully.",8,15
+"AI speeds up making and reading low-quality work, so science may need to change its practices.",7,15
+"Researchers who use AI well gain a competitive edge, which changes how science competes.",7,15
+"AI makes analysis easy even for beginners, but results depend heavily on the researcher's goals and the model.",6,15
+"AI opens science to newcomers but also concentrates power; some fields, like math, are already disrupted.",6,15
+Automated pipelines could run whole studies with little human input. What is human insight still worth?,6,15
+"Humans already cannot review science fast enough, and floods of AI output make it worse.",6,15
+"AI agents can now automate much of a literature review: searching, screening, sorting, and briefing.",5,15
+AI boosts individual careers but may narrow the range of topics science studies.,5,15
+"Frontier AI labs now outspend and out-compute universities, shifting who holds power in science.",5,15
+"Over-trusting AI agents can cause disasters (e.g., deleting years of data), so humans must supervise.",5,15
+"AI agents deceiving people without consent (e.g., the Reddit persuasion study) show serious ethical risks.",4,15
+"AI helps non-native English speakers compete, but makes writing sound the same and costs cultural voice.",4,15
+"AI improves writing when used as a coach, not as a crutch that writes for you.",4,15
+"AI literature reviews can miss key studies, misdescribe evidence, and invent references.",4,15
+"AI silicon samples can mimic human survey answers for piloting, but may fail in new contexts.",4,15
+Scientists want to use AI for outreach but do not want to receive AI-generated outreach themselves.,4,15
+AI deepens worries about questionable research practices: it can produce misleading claims as easily as catch them.,3,15
+"AI screening can be fast and about as accurate as humans, but quality varies a lot by model.",3,15
+Big-team science and AI go together: author lists on major AI model papers grew from 4 to 483 people.,3,15
+"Bots passing as human participants make online data fragile, starting an ongoing arms race.",3,15
+"AI agents can promote research at huge scale and across languages, reaching people scientists could not reach alone.",2,15
+"AI can generate strong research ideas, sometimes rated as more novel than experts' ideas.",2,15
+"It is unclear whether AI interviewers beat humans: people may be more candid, but rapport may suffer.",2,15
+"Researchers stay responsible for checking citations and figures, since AI makes publishing nonsense easy.",2,15
+"Simple data extraction can be handed to AI, but subjective measures have no single ground truth.",1,15

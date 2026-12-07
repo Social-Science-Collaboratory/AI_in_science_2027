@@ -8,16 +8,16 @@ As reviewed throughout this guide, AI is radically redefining the nature of scie
 
 | \# | Statement | Votes |
 |:---:|:-------------------------------------------------------------------------------|--------:|
-| 1 | The goal of science is human understanding, not just correct answers produced by machines. | 92% |
-| 2 | As fewer students review literature by hand, fewer people truly read the scientific record. | 67% |
-| 3 | Working well with many humans and AI agents is now a core scientific skill, yet science rarely teaches it. | 58% |
-| 4 | Leaning on AI may weaken critical thinking and cause researchers to miss more errors. | 58% |
-| 5 | Telling real research from AI slop is getting harder, so readers must check sources carefully. | 58% |
-| 6 | Humans already cannot review science fast enough, and floods of AI output make it worse. | 42% |
-| 7 | Researchers who use AI well gain a competitive edge, which changes how science competes. | 42% |
-| 8 | Frontier AI labs now outspend and out-compute universities, shifting who holds power in science. | 42% |
-| 9 | AI speeds up making and reading low-quality work, so science may need to change its practices. | 42% |
-| 10 | Automated pipelines could run whole studies with little human input, so scientists must define what human insight still adds. | 33% |
+| 1 | The goal of science is human understanding, not just correct answers produced by machines. | 80% |
+| 2 | Leaning on AI may weaken critical thinking and cause researchers to miss more errors. | 67% |
+| 3 | Working well with many humans and AI agents is now a core scientific skill, yet science rarely teaches it. | 60% |
+| 4 | As fewer students review literature by hand, fewer people truly read the scientific record. | 53% |
+| 5 | Telling real research from AI slop is getting harder, so readers must check sources carefully. | 53% |
+| 6 | AI speeds up making and reading low-quality work, so science may need to change its practices. | 47% |
+| 7 | Researchers who use AI well gain a competitive edge, which changes how science competes. | 47% |
+| 8 | AI opens science to newcomers but also concentrates power; some fields, like math, are already disrupted. | 40% |
+| 9 | Humans already cannot review science fast enough, and floods of AI output make it worse. | 40% |
+| 10 | Automated pipelines could run whole studies with little human input, so scientists must define what human insight still adds. | 40% |
 
 : The top 10 points to carry forward, chosen from 30 summary statements of the semester. {#tbl-epilogue-top-statements}
 
